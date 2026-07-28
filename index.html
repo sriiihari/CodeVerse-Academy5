@@ -1,1 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CodeVerse Academy</title>
+  <link rel="stylesheet" href="style.css" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700;900&family=Rajdhani:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+</head>
+<body>
 
+  <!-- Animated Background Layers -->
+  <div class="bg-stars" aria-hidden="true"></div>
+
+  <div class="bg-particles" aria-hidden="true">
+    <span></span><span></span><span></span><span></span><span></span>
+    <span></span><span></span><span></span><span></span><span></span>
+  </div>
+
+  <div class="bg-orbs" aria-hidden="true">
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+    <div class="orb orb-3"></div>
+  </div>
+
+  <!-- ── Landing Hero ── -->
+  <main class="landing" id="landing">
+    <div class="landing-content">
+
+      <div class="academy-badge">✦ The Academy Awaits ✦</div>
+
+      <h1 class="title">
+        <span class="title-code">Code</span><span class="title-verse">Verse</span>
+        <span class="title-academy">Academy</span>
+      </h1>
+
+      <p class="subtitle">
+        A fantasy realm where programming knowledge<br />unlocks the world.
+      </p>
+
+      <button class="btn-primary" id="beginBtn" aria-label="Begin your journey">
+        <span class="btn-glow" aria-hidden="true"></span>
+        Begin Your Journey
+      </button>
+
+      <p class="returning-link" id="returningLine">
+        Already an adventurer?
+        <a href="#" id="continueLink">Continue your quest</a>
+      </p>
+
+    </div>
+
+    <div class="scroll-hint" aria-hidden="true">✦</div>
+  </main>
+
+  <!-- ── Character Creation Modal ── -->
+  <div
+    class="modal-overlay"
+    id="charModal"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="modalTitle"
+  >
+    <div class="modal">
+
+      <div class="modal-header">
+        <div class="modal-step-badge">New Adventurer</div>
+        <h2 id="modalTitle">Who are you, traveller?</h2>
+        <p>The Academy keeps records of all who enter its halls.</p>
+      </div>
+
+      <div class="modal-body">
+
+        <!-- Name -->
+        <div class="form-group">
+          <label for="playerName">Your name, adventurer:</label>
+          <input
+            type="text"
+            id="playerName"
+            placeholder="Enter your name…"
+            maxlength="24"
+            autocomplete="off"
+            spellcheck="false"
+          />
+          <span class="input-error" id="nameError" role="alert">
+            Please enter your name to continue.
+          </span>
+        </div>
+
+        <!-- Avatar -->
+        <div class="form-group">
+          <label>Choose your class:</label>
+          <div class="avatar-grid" role="radiogroup" aria-label="Character class">
+
+            <div class="avatar-card" data-avatar="warrior" tabindex="0" role="radio" aria-checked="false">
+              <div class="avatar-icon warrior" aria-hidden="true">⚔️</div>
+              <span>Warrior</span>
+            </div>
+
+            <div class="avatar-card" data-avatar="mage" tabindex="0" role="radio" aria-checked="false">
+              <div class="avatar-icon mage" aria-hidden="true">🧙</div>
+              <span>Mage</span>
+            </div>
+
+            <div class="avatar-card" data-avatar="ranger" tabindex="0" role="radio" aria-checked="false">
+              <div class="avatar-icon ranger" aria-hidden="true">🏹</div>
+              <span>Ranger</span>
+            </div>
+
+            <div class="avatar-card" data-avatar="guardian" tabindex="0" role="radio" aria-checked="false">
+              <div class="avatar-icon guardian" aria-hidden="true">🛡️</div>
+              <span>Guardian</span>
+            </div>
+
+          </div>
+          <span class="input-error" id="avatarError" role="alert">
+            Please choose your class.
+          </span>
+        </div>
+
+      </div><!-- /modal-body -->
+
+      <div class="modal-footer">
+        <button class="btn-secondary" id="closeModal">← Back</button>
+        <button class="btn-primary" id="startAdventure">
+          <span class="btn-glow" aria-hidden="true"></span>
+          Enter the Academy
+        </button>
+      </div>
+
+    </div><!-- /modal -->
+  </div><!-- /modal-overlay -->
+
+  <script src="script.js"></script>
+</body>
+</html>
